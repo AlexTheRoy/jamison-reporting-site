@@ -304,7 +304,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(-
       <div class="panel">
         <div class="pt">Largest Extreme-tier ZIPs by housing units</div>
         <table class="mtable">
-          <thead><tr><th>ZIP</th><th>County</th><th class="r">Score 0&ndash;100</th><th class="r">Hail score</th><th class="r">Hurricane score</th><th class="r">Residents in high-hurricane tracts</th><th class="r">Housing units</th></tr></thead>
+          <thead><tr><th>ZIP</th><th>County</th><th class="r">Score 0-100</th><th class="r">Hail score</th><th class="r">Hurricane score</th><th class="r">Residents in high-hurricane tracts</th><th class="r">Housing units</th></tr></thead>
           <tbody>
             <tr><td class="nm">75035</td><td>Collin County</td><td class="r">63.5</td><td class="r">98.1</td><td class="r">36.5</td><td class="r">0%</td><td class="r">29,607</td></tr>
 <tr><td class="nm">78542</td><td>Hidalgo County</td><td class="r">80.3</td><td class="r">86.9</td><td class="r">94.3</td><td class="r">95%</td><td class="r">26,187</td></tr>
@@ -376,7 +376,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(-
       <div class="panel" style="margin-bottom:18px;">
         <div class="pt">Your top lead ZIPs in the six counties</div>
         <table class="mtable">
-          <thead><tr><th>ZIP</th><th>County</th><th>Tier</th><th class="r">Hail score</th><th class="r">Score 0&ndash;100</th><th class="r">Households</th><th class="r">Med. income</th><th class="r">Own rate</th><th>Prime target</th><th class="r">Home leads</th><th class="r">Auto leads</th></tr></thead>
+          <thead><tr><th>ZIP</th><th>County</th><th>Tier</th><th class="r">Hail score</th><th class="r">Score 0-100</th><th class="r">Households</th><th class="r">Med. income</th><th class="r">Own rate</th><th>Prime target</th><th class="r">Home leads</th><th class="r">Auto leads</th></tr></thead>
           <tbody>
             <tr><td class="nm">78633</td><td>Williamson</td><td><span class="tag green">Low</span></td><td class="r">92.0</td><td class="r">64.5</td><td class="r">14,245</td><td class="r">$100,936</td><td class="r">91.7%</td><td>Yes</td><td class="r">38</td><td class="r">4</td></tr>
 <tr><td class="nm">78641</td><td>Travis</td><td><span class="tag green">Low</span></td><td class="r">84.9</td><td class="r">57.2</td><td class="r">35,410</td><td class="r">$135,024</td><td class="r">77.2%</td><td>Yes</td><td class="r">37</td><td class="r">4</td></tr>
@@ -509,7 +509,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(-
       <div class="panel">
         <ul class="cfg">
             <li><span class="ck">Risk source</span><span class="cv">FEMA National Risk Index, census tract table, December 2025 release (hail, hurricane, strong wind, inland flooding, coastal flooding, tornado), all 6,883 Texas tracts. The December 2025 release reports river flooding as inland flooding.</span></li>
-            <li><span class="ck">Geography</span><span class="cv">U.S. Census Bureau 2020 ZIP Code Tabulation Areas and the 2020 ZCTA-to-tract relationship file. The file reports land-area overlaps, not population, so each tract&#39;s values are weighted into a ZIP by the tract&#39;s population times the share of its land inside the ZIP. Tract parts outside Texas are not scored. Housing counts from ACS 2020&ndash;2024.</span></li>
+            <li><span class="ck">Geography</span><span class="cv">U.S. Census Bureau 2020 ZIP Code Tabulation Areas and the 2020 ZCTA-to-tract relationship file. The file reports land-area overlaps, not population, so each tract&#39;s values are weighted into a ZIP by the tract&#39;s population times the share of its land inside the ZIP. Tract parts outside Texas are not scored. Housing counts from ACS 2020-2024.</span></li>
             <li><span class="ck">Leads</span><span class="cv">All 3,233 GOAL leads for this account, Jan 1 to Oct 15, 2026 (2,786 Home, 447 Auto), counted by ZIP. 2,782 of 2,786 Home leads and 446 of 447 Auto leads matched a populated Texas ZIP. 4 Home and 1 Auto leads came from PO-box or non-residential ZIPs (75710, 76385, 78646, 79712) with no Census profile.</span></li>
             <li><span class="ck">Limits</span><span class="cv">A ZIP score describes the ZIP, not a house. Roof age and material, construction, elevation and distance to the water decide each quote; the tiers decide where to ask first.</span></li>
             <li><span class="ck">Files</span><span class="cv"><a href="Jamison-TX-ZIP-Data-10-15-26.csv" style="color:var(--blue)"><b>Jamison-TX-ZIP-Data-10-15-26.csv</b></a> &middot; every ZIP, every score, tier and treatment column, plus the demographics used in the companion report.</span></li>
