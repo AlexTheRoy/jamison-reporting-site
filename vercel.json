@@ -5,57 +5,122 @@
   "redirects": [
     {
       "source": "/Jamison-Campaign-Overview-YTD-10-16-26",
-      "destination": "/Jamison-Campaign-Overview-YTD-11-25-26",
+      "destination": "/Jamison-Campaign-Overview-YTD-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Campaign-Overview-YTD-10-16-26.html",
-      "destination": "/Jamison-Campaign-Overview-YTD-11-25-26",
+      "destination": "/Jamison-Campaign-Overview-YTD-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Home-Campaign-Performance-YTD-10-16-26",
-      "destination": "/Jamison-Home-Campaign-Performance-YTD-11-25-26",
+      "destination": "/Jamison-Home-Campaign-Performance-YTD-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Home-Campaign-Performance-YTD-10-16-26.html",
-      "destination": "/Jamison-Home-Campaign-Performance-YTD-11-25-26",
+      "destination": "/Jamison-Home-Campaign-Performance-YTD-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Auto-Campaign-Performance-YTD-10-16-26",
-      "destination": "/Jamison-Auto-Campaign-Performance-YTD-11-25-26",
+      "destination": "/Jamison-Auto-Campaign-Performance-YTD-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Auto-Campaign-Performance-YTD-10-16-26.html",
-      "destination": "/Jamison-Auto-Campaign-Performance-YTD-11-25-26",
+      "destination": "/Jamison-Auto-Campaign-Performance-YTD-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Inbound-Call-Review-10-16-26",
-      "destination": "/Jamison-Inbound-Call-Review-11-25-26",
+      "destination": "/Jamison-Inbound-Call-Review-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Inbound-Call-Review-10-16-26.html",
-      "destination": "/Jamison-Inbound-Call-Review-11-25-26",
+      "destination": "/Jamison-Inbound-Call-Review-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Source-ZIP-Sales-10-27-26",
-      "destination": "/Jamison-Source-ZIP-Sales-11-25-26",
+      "destination": "/Jamison-Source-ZIP-Sales-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-Source-ZIP-Sales-10-27-26.html",
-      "destination": "/Jamison-Source-ZIP-Sales-11-25-26",
+      "destination": "/Jamison-Source-ZIP-Sales-12-03-26",
       "permanent": false
     },
     {
       "source": "/Jamison-ZIP-Sales-10-27-26.csv",
-      "destination": "/Jamison-ZIP-Sales-11-25-26.csv",
+      "destination": "/Jamison-ZIP-Sales-12-03-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Campaign-Overview-YTD-11-25-26",
+      "destination": "/Jamison-Campaign-Overview-YTD-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Campaign-Overview-YTD-11-25-26.html",
+      "destination": "/Jamison-Campaign-Overview-YTD-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Home-Campaign-Performance-YTD-11-25-26",
+      "destination": "/Jamison-Home-Campaign-Performance-YTD-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Home-Campaign-Performance-YTD-11-25-26.html",
+      "destination": "/Jamison-Home-Campaign-Performance-YTD-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Auto-Campaign-Performance-YTD-11-25-26",
+      "destination": "/Jamison-Auto-Campaign-Performance-YTD-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Auto-Campaign-Performance-YTD-11-25-26.html",
+      "destination": "/Jamison-Auto-Campaign-Performance-YTD-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Inbound-Call-Review-11-25-26",
+      "destination": "/Jamison-Inbound-Call-Review-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Inbound-Call-Review-11-25-26.html",
+      "destination": "/Jamison-Inbound-Call-Review-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Source-ZIP-Sales-11-25-26",
+      "destination": "/Jamison-Source-ZIP-Sales-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Source-ZIP-Sales-11-25-26.html",
+      "destination": "/Jamison-Source-ZIP-Sales-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-ZIP-Sales-11-25-26.csv",
+      "destination": "/Jamison-ZIP-Sales-12-03-26.csv",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Most-Valuable-Prospect-11-25-26",
+      "destination": "/Jamison-Most-Valuable-Prospect-12-03-26",
+      "permanent": false
+    },
+    {
+      "source": "/Jamison-Most-Valuable-Prospect-11-25-26.html",
+      "destination": "/Jamison-Most-Valuable-Prospect-12-03-26",
       "permanent": false
     }
   ],
